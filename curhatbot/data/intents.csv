@@ -1,0 +1,33 @@
+text,intent
+Aku cemas terus akhir-akhir ini,anxiety
+Aku takut gagal dan kepikiran terus,anxiety
+Aku deg-degan kalau ingat besok presentasi,anxiety
+Aku panik kalau mikirin masa depan,anxiety
+Aku sedih banget habis putus,sadness
+Aku ngerasa hampa dan kosong,sadness
+Aku nangis terus belakangan ini,sadness
+Hari ini rasanya berat banget,sadness
+"Aku capek banget kuliah, tugas numpuk",burnout
+"Aku burnout, rasanya mau menyerah",burnout
+Aku lelah mental dan fisik,burnout
+Aku kewalahan sama semua hal,burnout
+Aku overthinking terus sampai susah tidur,overthinking
+Pikiranku muter terus gak berhenti,overthinking
+Aku selalu mikir kemungkinan buruk,overthinking
+Aku menyesal dan mengulang-ulang kejadian,overthinking
+"Aku berantem sama orang tua, pusing",conflict
+Aku ribut sama pasangan,conflict
+Aku konflik sama temen dekat,conflict
+Aku takut ngomong karena nanti jadi ribut,conflict
+"Aku ngerasa sendirian, kayak gak punya temen",lonely
+Aku kesepian walau banyak orang,lonely
+Aku bingung harus cerita ke siapa,lonely
+Aku merasa terasing di lingkungan,lonely
+Aku marah banget sama temenku,anger
+Aku kesal dan pengen meledak,anger
+Aku emosi karena diperlakukan buruk,anger
+Aku jengkel banget sama sikapnya,anger
+Aku insecure sama diri sendiri,self_esteem
+Aku ngerasa gak cukup baik,self_esteem
+Aku minder terus,self_esteem
+Aku gak percaya diri,self_esteem
